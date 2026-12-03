@@ -1,29 +1,34 @@
-# Hi, I'm Sena 👋
+# Hi, I'm Sena.
 
-I'm a Software Engineering graduate interested in **Product Design, UI/UX, and Frontend Development**.
+**Software Engineering Graduate · Design-oriented Developer**
 
-I enjoy turning ideas into thoughtful, intuitive, and visually engaging digital experiences. I'm especially interested in the intersection of design and technology — understanding not only *how* something works, but *why* it should work that way.
+I'm a Software Engineering graduate with a strong interest in UI/UX design, digital product design, and frontend development.
 
-### What I'm focusing on
+I enjoy combining visual design with technology to create intuitive, functional, and engaging digital experiences. My engineering background allows me to approach design from both a creative and technical perspective.
 
-- **Product Design:** User experience, interface design, and design thinking
-- **Frontend Development:** Building responsive and interactive web interfaces
-- **Creative Development:** Exploring motion, micro-interactions, and visual storytelling
+## Areas of Interest
 
-### Tools & Technologies
+- UI/UX & Digital Product Design
+- Frontend Development
+- Creative Web Design
+- Interactive & AI-powered Experiences
 
-**Design:** Figma, UI/UX Design, Prototyping
+## Selected Projects
 
-**Frontend:** HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS
+| Project | Overview | Technologies |
+| --- | --- | --- |
+| [Language Journey](https://github.com/senaidiz/Graduation-Project) | AI-powered mobile language learning application featuring personalized learning experiences and interactive interfaces. | Kotlin, Jetpack Compose, FastAPI, OpenAI |
+| [Food Delivery](https://github.com/senaidiz/Food-Delivery) | Full-stack food delivery web application with customer-facing interfaces and an administrative panel. | React, Express.js, PostgreSQL |
+| [DocAI](https://github.com/senaidiz/DocAI) | Document interaction application that allows users to upload documents and ask questions about their content. | React, FastAPI, pgvector, Docker |
 
-**Other:** Git, GitHub, PostgreSQL
+## Tools & Technologies
 
-### Currently
+**Design & Prototyping:** Figma, Blender
 
-- Building my product design and frontend portfolio
-- Improving my design-to-code workflow
-- Exploring interaction design and creative web experiences
+**Frontend & Mobile:** HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, Kotlin, Jetpack Compose
 
-### Let's connect
+**Additional Technical Experience:** Python, FastAPI, PostgreSQL, Git, Docker, AI integration
 
-[GitHub](https://github.com/senaidiz)
+## Currently Exploring
+
+Product design, design systems, interaction design, creative development, and design-to-code workflows.
